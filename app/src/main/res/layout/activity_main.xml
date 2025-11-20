@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Search Bar -->
+    <EditText
+        android:id="@+id/searchBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Buscar productos..."
+        android:padding="16dp"
+        android:background="#F5F5F5"
+        android:textColor="#000000"
+        android:layout_margin="16dp"
+        android:drawableStart="@drawable/ic_search"
+        android:drawablePadding="8dp" />
+
+    <!-- Grid de productos (ejemplo visual) -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:alignmentMode="alignMargins"
+        android:columnOrderPreserved="false"
+        android:padding="16dp">
+
+        <!-- Tarjeta 1 -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/card_background"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/productImage1"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/placeholder_image"
+                android:scaleType="centerCrop" />
+
+            <TextView
+                android:id="@+id/productName1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Lorem ipsum dolor sit"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp" />
+
+            <Button
+                android:id="@+id/buyButton1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BUY"
+                android:backgroundTint="#00FF00"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp" />
+
+        </FrameLayout>
+
+        <!-- Tarjeta 2 -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_marginStart="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/card_background"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/productImage2"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/placeholder_image"
+                android:scaleType="centerCrop" />
+
+            <TextView
+                android:id="@+id/productName2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Lorem ipsum dolor sit"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp" />
+
+            <Button
+                android:id="@+id/buyButton2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BUY"
+                android:backgroundTint="#00FF00"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp" />
+
+        </FrameLayout>
+
+        <!-- Tarjeta 3 -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/card_background"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/productImage3"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/placeholder_image"
+                android:scaleType="centerCrop" />
+
+            <TextView
+                android:id="@+id/productName3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Lorem ipsum dolor sit"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp" />
+
+            <Button
+                android:id="@+id/buyButton3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BUY"
+                android:backgroundTint="#00FF00"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp" />
+
+        </FrameLayout>
+
+        <!-- Tarjeta 4 -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_marginStart="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/card_background"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/productImage4"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/placeholder_image"
+                android:scaleType="centerCrop" />
+
+            <TextView
+                android:id="@+id/productName4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Lorem ipsum dolor sit"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp" />
+
+            <Button
+                android:id="@+id/buyButton4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BUY"
+                android:backgroundTint="#00FF00"
+                android:textColor="#000000"
+                android:layout_marginTop="16dp" />
+
+        </FrameLayout>
+
+    </GridLayout>
+
+    <!-- Campos para agregar producto -->
+    <EditText
+        android:id="@+id/txtProducto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre del producto"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/txtPrecio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberDecimal"
+        android:hint="Precio"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/txtUnidad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Stock"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp" />
+
+    <EditText
+        android:id="@+id/txtCategoria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Descripción"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnAgregar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Agregar"
+        android:layout_margin="16dp" />
+
+    <!-- Lista de productos -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewProductos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        android:scrollbars="vertical" />
+
+</LinearLayout>
